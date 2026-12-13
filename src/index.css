@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+@theme {
+  --color-magic-fire: #FF6B2B;
+  --color-magic-cyan: #22D3EE;
+  --color-gold-loot: #FBBF24;
+  --color-hp-crimson: #EF4444;
+  --color-heal-emerald: #10B981;
+
+  --color-dark-primary: #FFB59A;
+  --color-dark-on-primary: #5B1B00;
+  --color-dark-primary-container: #FF6B2B;
+  --color-dark-on-primary-container: #5C1C00;
+  --color-dark-secondary: #FFB59A;
+  --color-dark-on-secondary: #591D03;
+  --color-dark-secondary-container: #763216;
+  --color-dark-on-secondary-container: #FD9D78;
+  --color-dark-tertiary: #71D2FF;
+  --color-dark-on-tertiary: #003547;
+  --color-dark-tertiary-container: #00A5D7;
+  --color-dark-on-tertiary-container: #003648;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-surface: #121318;
+  --color-dark-surface-container-low: #191B22;
+  --color-dark-surface-container: #1F222B;
+  --color-dark-surface-container-high: #282C38;
+  --color-dark-on-surface: #F3F4F6;
+  --color-dark-on-surface-variant: #9CA3AF;
+  --color-dark-outline: #4B5563;
+  --color-dark-outline-variant: #374151;
+
+  --font-display: "Cuprum", sans-serif;
+  --font-headline: "Cuprum", sans-serif;
+  --font-title: "Alatsi", sans-serif;
+  --font-body: "Alatsi", sans-serif;
+  --font-label: "Alatsi", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+
+  --radius-sm: 4px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --text-display-lg: 44px;
+  --text-display-lg--line-height: 48px;
+  --text-display-lg--letter-spacing: 0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 30px;
+  --text-display-lg-mobile--line-height: 36px;
+  --text-display-lg-mobile--letter-spacing: 0.25px;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-headline-lg: 28px;
+  --text-headline-lg--line-height: 34px;
+  --text-headline-lg--letter-spacing: 0.25px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 22px;
+  --text-headline-md--line-height: 28px;
+  --text-headline-md--letter-spacing: 0.15px;
+  --text-headline-md--font-weight: 700;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--letter-spacing: 0.1px;
+  --text-title-md--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 18px;
+  --text-label-lg--letter-spacing: 0.25px;
+  --text-label-lg--font-weight: 400;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.4px;
+  --text-label-sm--font-weight: 600;
+
+  --text-mono-md: 14px;
+  --text-mono-md--line-height: 20px;
+  --text-mono-md--letter-spacing: 0px;
+  --text-mono-md--font-weight: 600;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@keyframes hitShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  45% { transform: translateX(6px); }
+  70% { transform: translateX(-4px); }
+  90% { transform: translateX(3px); }
+}
+
+@keyframes floatDamage {
+  0% { opacity: 0; transform: translateY(8px) scale(0.9); }
+  20% { opacity: 1; transform: translateY(0) scale(1); }
+  80% { opacity: 1; transform: translateY(-16px) scale(1); }
+  100% { opacity: 0; transform: translateY(-24px) scale(0.95); }
+}
+
+.animate-hit-shake {
+  animation: hitShake 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-float-damage {
+  animation: floatDamage 850ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hit-shake,
+  .animate-float-damage {
+    animation: none;
+  }
+}

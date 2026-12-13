@@ -1,0 +1,389 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Player Skill Selection — ADVENTURING IN DUNGEON</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="496ac3ad12ffe668===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'magic-fire': '#FF6B2B',
+        'magic-cyan': '#22D3EE',
+        'gold-loot': '#FBBF24',
+        'hp-crimson': '#EF4444',
+        'heal-emerald': '#10B981',
+        'light-primary': '#A83900',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FF6B2B',
+        'light-on-primary-container': '#5C1C00',
+        'light-secondary': '#94492B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE9E79',
+        'light-on-secondary-container': '#773317',
+        'light-tertiary': '#006686',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00A5D7',
+        'light-on-tertiary-container': '#003648',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-surface': '#FFF8F6',
+        'light-surface-container-low': '#FFF1EC',
+        'light-surface-container': '#FFE9E2',
+        'light-surface-container-high': '#FDE3DA',
+        'light-on-surface': '#261813',
+        'light-on-surface-variant': '#594138',
+        'light-outline': '#8D7167',
+        'light-outline-variant': '#E2BFB3',
+        'dark-primary': '#FFB59A',
+        'dark-on-primary': '#5B1B00',
+        'dark-primary-container': '#FF6B2B',
+        'dark-on-primary-container': '#5C1C00',
+        'dark-secondary': '#FFB59A',
+        'dark-on-secondary': '#591D03',
+        'dark-secondary-container': '#763216',
+        'dark-on-secondary-container': '#FD9D78',
+        'dark-tertiary': '#71D2FF',
+        'dark-on-tertiary': '#003547',
+        'dark-tertiary-container': '#00A5D7',
+        'dark-on-tertiary-container': '#003648',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-surface': '#121318',
+        'dark-surface-container-low': '#191B22',
+        'dark-surface-container': '#1F222B',
+        'dark-surface-container-high': '#282C38',
+        'dark-on-surface': '#F3F4F6',
+        'dark-on-surface-variant': '#9CA3AF',
+        'dark-outline': '#4B5563',
+        'dark-outline-variant': '#374151',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cuprum"', 'sans-serif'],
+        'headline': ['"Cuprum"', 'sans-serif'],
+        'title': ['"Alatsi"', 'sans-serif'],
+        'body': ['"Alatsi"', 'sans-serif'],
+        'label': ['"Alatsi"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;family=Cuprum:wght@700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-magic-fire selection:text-dark-on-surface">
+
+  <div class="relative min-h-screen w-full flex flex-col bg-dark-surface overflow-hidden">
+    <!-- Background Artwork -->
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAs1dE-H-loY8PmuZZ8D01xssyqc5XEyHBoZGi2kolclxCcdZS2xY0de0pfRqlWufmr4Jcg1fozLeW38UfWtJ2n87-ZEr6J88fEZpiGT2pJTKubM0HY03MV0EUWXOHytsOjR9jUivEzw7qed-FnUe03w8lRx1Oh44Pp3DyE3zkpN0TQ-KpsBYsf6q-ykPX8_lPG1XNfEr8F66qZCuSbhmpC-xa2ruK2xzD5uRDCZXJlUPAhrKsZq7FXmkR6" alt class="absolute inset-0 w-full h-full object-cover opacity-20 pointer-events-none" data-stitch-original-src="3055563f99a46ec1===../../images/dungeon_title_bg.jpg">
+
+    <!-- Top Header -->
+    <header class="relative z-10 w-full bg-dark-surface-container-low/90 border-b border-dark-outline-variant px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-magic-fire font-mono text-label-sm">
+          <span data-design-text-token="label-sm">100-FLOOR DUNGEON</span>
+        </span>
+        <h1 class="font-display text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">ADVENTURING IN DUNGEON</h1>
+      </div>
+      <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">STEP 1 • CHOOSE YOUR SKILL</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="relative z-10 flex-1 w-full max-w-6xl mx-auto px-gutter-xl py-gutter-xl flex flex-col gap-gutter-lg justify-center">
+
+      <!-- Hero Profile Strip -->
+      <section class="rounded-md bg-dark-surface-container/95 border border-dark-outline-variant p-gutter-lg flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDYBh1fW1Qp7gSS2OA8qUgzbG9qaEvQOFGfTidPSWDhn77sgAQp9nXRvIj27Rpi1GwRcO2XO59pcC4ptQHe7ykkDYqPDFbAyIGcO2mxoz4xeFA2W3gkw374RGCBsMRKJ67nTZY1KAUScEvPIaE-jiZz80_uErDZ6rItaaTxV4XxQkHIBZMSHHXhyjpbMz_Tl0HIlvjbtuBlQEbEUENEJXCXyfQzJW4sIburZyMds90Z03AUfDgjwK35" alt="18-year-old Hero in black coat" class="w-24 h-24 rounded-md object-cover border-2 border-magic-fire shrink-0" data-stitch-original-src="dda0a958b2b39185===../../images/hero_portrait.jpg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface" data-design-text-token="display-lg">PLAYER SKILL SELECTION</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              You enter the dungeon as an 18-year-old lone swordsman in a black coat. Select one combat discipline before descending to Floor 1.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <div class="rounded bg-dark-surface-container-high border border-dark-outline-variant px-gutter-md py-gutter-sm flex flex-col">
+            <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">BASE HP</span>
+            <span class="font-headline text-headline-md text-hp-crimson tabular-nums" data-design-text-token="headline-md">300 HP</span>
+          </div>
+          <div class="rounded bg-dark-surface-container-high border border-dark-outline-variant px-gutter-md py-gutter-sm flex flex-col">
+            <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">STARTING GEAR</span>
+            <span class="font-headline text-headline-md text-gold-loot" data-design-text-token="headline-md">Iron Sword</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skill Grid + Live Inspector -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+        <!-- 4 Skill Cards -->
+        <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
+          <!-- Healer -->
+          <div role="button" tabindex="0" data-skill="healer" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="skill-card h-full rounded-md bg-dark-surface-container/95 border-2 border-dark-outline-variant p-gutter-lg transition-colors duration-state-change hover:border-heal-emerald cursor-pointer flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-headline text-headline-lg text-heal-emerald" data-design-text-token="headline-lg">Healer</h3>
+                <span class="material-symbols-outlined text-headline-md text-heal-emerald" aria-hidden="true">favorite</span>
+              </div>
+              <span class="font-mono text-label-sm text-dark-on-surface" data-design-text-token="label-sm">Regains 30% Health Once Per Floor</span>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                Channel restorative light in battle to recover 90 HP once on every floor, keeping you alive against swarms and boss combos.
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-dark-outline-variant">
+              <span class="font-mono text-label-sm text-heal-emerald" data-design-text-token="label-sm">[E] Active Skill</span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">+90 HP / Floor</span>
+            </div>
+          </div>
+
+          <!-- Defender -->
+          <div role="button" tabindex="0" data-skill="defender" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="skill-card h-full rounded-md bg-dark-surface-container/95 border-2 border-dark-outline-variant p-gutter-lg transition-colors duration-state-change hover:border-magic-cyan cursor-pointer flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-headline text-headline-lg text-magic-cyan" data-design-text-token="headline-lg">Defender</h3>
+                <span class="material-symbols-outlined text-headline-md text-magic-cyan" aria-hidden="true">shield</span>
+              </div>
+              <span class="font-mono text-label-sm text-dark-on-surface" data-design-text-token="label-sm">Increases Defense Up To 45%</span>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                Fortify your black coat with an arcane barrier that absorbs 45% of all incoming monster and boss damage.
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-dark-outline-variant">
+              <span class="font-mono text-label-sm text-magic-cyan" data-design-text-token="label-sm">Passive Aura</span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">-45% Damage Taken</span>
+            </div>
+          </div>
+
+          <!-- Attacker -->
+          <div role="button" tabindex="0" data-skill="attacker" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="skill-card h-full rounded-md bg-dark-surface-container/95 border-2 border-dark-outline-variant p-gutter-lg transition-colors duration-state-change hover:border-gold-loot cursor-pointer flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-headline text-headline-lg text-gold-loot" data-design-text-token="headline-lg">Attacker</h3>
+                <span class="material-symbols-outlined text-headline-md text-gold-loot" aria-hidden="true">swords</span>
+              </div>
+              <span class="font-mono text-label-sm text-dark-on-surface" data-design-text-token="label-sm">Increases Damage Up To 45%</span>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                Unleash relentless swordsmanship that boosts your Iron Sword and every boss-chest weapon strike by 45%.
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-dark-outline-variant">
+              <span class="font-mono text-label-sm text-gold-loot" data-design-text-token="label-sm">Passive Aura</span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">+45% Sword ATK</span>
+            </div>
+          </div>
+
+          <!-- Mage -->
+          <div role="button" tabindex="0" data-skill="mage" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="skill-card h-full rounded-md bg-dark-surface-container/95 border-2 border-magic-fire p-gutter-lg transition-colors duration-state-change hover:border-magic-fire cursor-pointer flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-headline text-headline-lg text-magic-fire" data-design-text-token="headline-lg">Mage</h3>
+                <span class="material-symbols-outlined text-headline-md text-magic-fire" aria-hidden="true">local_fire_department</span>
+              </div>
+              <span class="font-mono text-label-sm text-dark-on-surface" data-design-text-token="label-sm">Sword + Fire Magic (3.5% HP)</span>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                Wield both steel and flame: your Fire Magic scorches every monster on the floor, reducing their health by 3.5%.
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-dark-outline-variant">
+              <span class="font-mono text-label-sm text-magic-fire" data-design-text-token="label-sm">[E] Fire Magic</span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">-3.5% Monster HP</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Selected Skill Inspector Panel -->
+        <aside data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-4 rounded-md bg-dark-surface-container-high/95 border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-sm">
+              <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">SELECTED DISCIPLINE</span>
+              <span id="detail-tag" class="font-mono text-label-sm text-magic-fire" data-design-text-token="label-sm">HYBRID</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 id="detail-name" class="font-display text-headline-lg text-magic-fire" data-design-text-token="headline-lg">Mage</h3>
+              <p id="detail-summary" class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">
+                Balances Iron Sword melee slashes with area-wide Fire Magic that burns 3.5% of every monster&#39;s HP.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm pt-gutter-sm">
+              <div class="flex items-center justify-between rounded bg-dark-surface-container px-gutter-md py-gutter-sm border border-dark-outline-variant">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">SWORD ATK</span>
+                <span id="detail-atk" class="font-mono text-label-sm text-dark-on-surface tabular-nums" data-design-text-token="label-sm">25 (Base)</span>
+              </div>
+              <div class="flex items-center justify-between rounded bg-dark-surface-container px-gutter-md py-gutter-sm border border-dark-outline-variant">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">DAMAGE REDUCTION</span>
+                <span id="detail-def" class="font-mono text-label-sm text-dark-on-surface tabular-nums" data-design-text-token="label-sm">0%</span>
+              </div>
+              <div class="flex items-center justify-between rounded bg-dark-surface-container px-gutter-md py-gutter-sm border border-dark-outline-variant">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">SPECIAL EFFECT</span>
+                <span id="detail-special" class="font-mono text-label-sm text-magic-fire tabular-nums" data-design-text-token="label-sm">-3.5% Enemy HP</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <a id="btn-confirm-skill" href="../adventuring-in-dungeon/AdventuringInDungeon.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-dark-primary text-dark-on-primary font-label text-label-lg border border-magic-fire transition-colors duration-state-change hover:bg-dark-primary-container hover:text-dark-on-surface">
+              <span id="btn-confirm-label" data-design-text-token="label-lg">Enter Floor 1 as Mage</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+            <p class="font-mono text-label-sm text-dark-on-surface-variant text-center" data-design-text-token="label-sm">
+              HP restores to 300 after every cleared floor
+            </p>
+          </div>
+        </aside>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (() => {
+      const SKILL_INFO = {
+        healer: {
+          name: 'Healer',
+          tag: 'SUSTAIN',
+          color: 'text-heal-emerald',
+          border: 'border-heal-emerald',
+          summary: 'Regain 30% of your max HP (+90 HP) once on every floor, ideal for surviving multi-monster ambushes and long boss battles.',
+          atk: '25 (Base)',
+          def: '0%',
+          special: '+90 HP / Floor',
+        },
+        defender: {
+          name: 'Defender',
+          tag: 'TANK',
+          color: 'text-magic-cyan',
+          border: 'border-magic-cyan',
+          summary: 'Increases defense up to 45%, cutting every monster strike and boss spell nearly in half.',
+          atk: '25 (Base)',
+          def: '45%',
+          special: 'Passive Shield',
+        },
+        attacker: {
+          name: 'Attacker',
+          tag: 'DPS',
+          color: 'text-gold-loot',
+          border: 'border-gold-loot',
+          summary: 'Increases damage up to 45%, turning your Iron Sword and boss chest weapons into devastating finishers.',
+          atk: '36 (+45%)',
+          def: '0%',
+          special: '+45% Weapon DMG',
+        },
+        mage: {
+          name: 'Mage',
+          tag: 'HYBRID',
+          color: 'text-magic-fire',
+          border: 'border-magic-fire',
+          summary: 'Balances Iron Sword melee slashes with area-wide Fire Magic that burns 3.5% of every monster\'s HP.',
+          atk: '25 (Base)',
+          def: '0%',
+          special: '-3.5% Enemy HP',
+        },
+      };
+
+      const cards = document.querySelectorAll('.skill-card');
+      const detailName = document.getElementById('detail-name');
+      const detailTag = document.getElementById('detail-tag');
+      const detailSummary = document.getElementById('detail-summary');
+      const detailAtk = document.getElementById('detail-atk');
+      const detailDef = document.getElementById('detail-def');
+      const detailSpecial = document.getElementById('detail-special');
+      const confirmLabel = document.getElementById('btn-confirm-label');
+
+      function selectSkill(key) {
+        const info = SKILL_INFO[key];
+        if (!info) return;
+
+        cards.forEach(c => {
+          c.classList.remove('border-heal-emerald', 'border-magic-cyan', 'border-gold-loot', 'border-magic-fire', 'border-dark-outline-variant');
+          c.classList.add(c.dataset.skill === key ? info.border : 'border-dark-outline-variant');
+        });
+
+        detailName.textContent = info.name;
+        detailName.className = `font-display text-headline-lg ${info.color}`;
+        detailTag.textContent = info.tag;
+        detailTag.className = `font-mono text-label-sm ${info.color}`;
+        detailSummary.textContent = info.summary;
+        detailAtk.textContent = info.atk;
+        detailDef.textContent = info.def;
+        detailSpecial.textContent = info.special;
+        detailSpecial.className = `font-mono text-label-sm ${info.color} tabular-nums`;
+        confirmLabel.textContent = `Enter Floor 1 as ${info.name}`;
+      }
+
+      cards.forEach(c => {
+        c.addEventListener('click', () => selectSkill(c.dataset.skill));
+        c.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            selectSkill(c.dataset.skill);
+          }
+        });
+      });
+
+      selectSkill('mage');
+    })();
+  </script>
+
+
+</body></html>

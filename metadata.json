@@ -1,0 +1,8 @@
+{
+  "name": "Adventuring in Dungeon",
+  "description": "A 100-floor dark fantasy dungeon crawler RPG. Choose your combat discipline—Healer, Defender, Attacker, or Mage—and battle monsters and bosses from Floor 1 to Floor 100.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
